@@ -14,7 +14,6 @@
     </button>
     <div class="collapse navbar-collapse" id="navbarCollapse">
       <ul class="navbar-nav me-auto mb-2 mb-md-0">
-        <?php // $vista la define cada página (principal.php, mensajes.php...): marcamos como 'active' solo la opción actual ?>
         <li class="nav-item">
           <a class="nav-link <?= $vista == 'principal' ? 'active' : '' ?>" href=".">Inicio</a>
         </li>

@@ -4,7 +4,6 @@
 // con las claves: nombre_completo, email, asunto y mensaje.
 
 $mensajes = [
-    // Mensaje de prueba de XSS: debe verse como texto, no ejecutarse
     [
         'nombre_completo' => 'Ana García López',
         'email' => 'ana.garcia@example.com',
