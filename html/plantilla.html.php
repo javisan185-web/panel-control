@@ -9,7 +9,7 @@
       content="Javier Santana"
     />
     <meta name="generator" content="Astro v5.18.2" />
-    <title>Panel de control - <?= $titulo ?></title>
+    <title>Panel de control - <?= htmlspecialchars($titulo) ?></title>
     <link
       rel="canonical"
       href="https://getbootstrap.com/docs/5.3/examples/navbar-fixed/"

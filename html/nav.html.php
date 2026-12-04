@@ -14,14 +14,15 @@
     </button>
     <div class="collapse navbar-collapse" id="navbarCollapse">
       <ul class="navbar-nav me-auto mb-2 mb-md-0">
+        <?php // $vista la define cada página (principal.php, mensajes.php...): marcamos como 'active' solo la opción actual ?>
         <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href=".">Inicio</a>
+          <a class="nav-link <?= $vista == 'principal' ? 'active' : '' ?>" href=".">Inicio</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="mensajes.php">Mensajes</a>
+          <a class="nav-link <?= $vista == 'mensajes' ? 'active' : '' ?>" href="mensajes.php">Mensajes</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="perfil.php">Perfil</a>
+          <a class="nav-link <?= $vista == 'perfil' ? 'active' : '' ?>" href="perfil.php">Perfil</a>
         </li>
         <li class="nav-item">
           <a class="nav-link" href="logout.php">Salir</a>

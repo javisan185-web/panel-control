@@ -262,6 +262,12 @@ body {
         </button>
         <p class="mt-5 mb-3 text-body-secondary">&copy; 2017–2026</p>
       </form>
+      <?php // Si login.php ha dejado un mensaje de error, lo mostramos en un recuadro rojo ?>
+      <?php if(isset($_SESSION['mensaje'])): ?>
+      <div class="alert alert-danger" role="alert">
+        <?= $_SESSION['mensaje'] ?>
+      </div>
+      <?php endif; ?>
     </main>
     <script
       src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"
